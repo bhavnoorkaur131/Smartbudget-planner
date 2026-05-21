@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Smart Budget Planner</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="cover-page">
+
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <main class="glass-panel animate-slide-up">
+        <div class="icon-circle">
+            <i class="fa-solid fa-user-plus"></i>
+        </div>
+
+        <h1 class="title-gradient">Create Account</h1>
+        <p class="subtitle">Start managing your finances smarter</p>
+
+        <form id="signup-form">
+
+            <div class="form-control">
+                <label>Name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+            <div class="form-control">
+                <label>Contact Number</label>
+                <input type="tel" placeholder="Enter your phone number" required>
+            </div>
+
+            
+            <div class="form-control">
+                <label>Gender</label>
+                <select required class="custom-select">
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-control">
+                <label>Birthday</label>
+                <input type="date" required>
+            </div>
+
+            <div class="form-control">
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-control">
+                <label>Password</label>
+                <input type="password" placeholder="Create a password" required>
+            </div>
+
+            <button type="submit" class="btn-glow w-100">
+                Sign Up <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </form>
+    </main>
+
+    <script>
+        // Simple redirect after signup
+        document.getElementById("signup-form").addEventListener("submit", function(e) {
+            e.preventDefault();
+            window.location.href = "app.html";
+        });
+    </script>
+
+</body>
+</html>
